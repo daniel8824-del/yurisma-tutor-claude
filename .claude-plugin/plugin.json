@@ -1,0 +1,11 @@
+{
+  "name": "yurisma-tutor",
+  "displayName": "유리스마 튜터",
+  "version": "0.3.0",
+  "description": "유리스마 튜터를 불러 단원과 개념, 수학 문제, 영어 지문과 어휘, 탐구 주제, 보고서와 글쓰기, 고전을 한 번에 한 물음씩 묻고 답하며 공부합니다.",
+  "author": {
+    "name": "유리스마"
+  },
+  "homepage": "https://tutor.yurismaschool.com/about",
+  "privacyPolicyUrl": "https://tutor.yurismaschool.com/privacy"
+}

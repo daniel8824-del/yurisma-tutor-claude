@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "yurisma-tutor": {
+      "type": "http",
+      "url": "https://tutor.yurismaschool.com/directory/mcp"
+    }
+  }
+}

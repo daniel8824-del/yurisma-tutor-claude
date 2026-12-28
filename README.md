@@ -64,7 +64,7 @@
 
 쓰고 계신 AI 앱이 대화를 어떻게 다루는지는 그 앱의 개인정보 안내를 따릅니다.
 
-[개인정보 안내 (Privacy policy)](https://tutor.yurismaschool.com/privacy) · [설명과 도움말](https://tutor.yurismaschool.com/about) · 문의 yurismaschool@gmail.com
+[개인정보 안내 (Privacy policy)](https://yurisma-tutor-production.up.railway.app/privacy) · [설명과 도움말](https://yurisma-tutor-production.up.railway.app/about) · 문의 yurismaschool@gmail.com
 
 ## 컴퓨터에 남기는 파일
 

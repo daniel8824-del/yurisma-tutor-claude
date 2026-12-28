@@ -2,7 +2,7 @@
   "mcpServers": {
     "yurisma-tutor": {
       "type": "http",
-      "url": "https://tutor.yurismaschool.com/directory/mcp"
+      "url": "https://yurisma-tutor-production.up.railway.app/directory/mcp"
     }
   }
 }
